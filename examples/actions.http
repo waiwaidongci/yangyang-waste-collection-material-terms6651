@@ -83,3 +83,13 @@ Content-Type: application/json
     "laminated"
   ]
 }
+
+###
+
+# 5. Expected HTTP 200 - 本班复核名单（默认 30 条，按容器占比抽样）
+POST {{base}}/v1/actions/build-shift-review-roster
+Content-Type: application/json
+
+{
+  "size": 30
+}
